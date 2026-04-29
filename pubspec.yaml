@@ -1,0 +1,42 @@
+name: encrypted_phone
+description: End-to-end encrypted point-to-point phone over HTTPS/WSS
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # WebRTC for real-time audio/video
+  flutter_webrtc: ^0.9.47
+
+  # WebSocket signaling channel
+  web_socket_channel: ^2.4.0
+
+  # E2E Encryption: X25519 key exchange + AES-256-GCM
+  cryptography: ^2.7.0
+
+  # UUID generation for room/session IDs
+  uuid: ^4.3.3
+
+  # Permission handling (microphone)
+  permission_handler: ^11.3.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Shared preferences for storing key pairs
+  shared_preferences: ^2.2.2
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
